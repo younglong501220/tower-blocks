@@ -1,6 +1,5 @@
 {
-  "name": "Stack 疊方塊",
-  "description": "經典 3D Stack 疊方塊遊戲，具備等角投影、動態色彩漸變、完美對齊連擊音效與物理掉落切片效果。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "疊疊高塔 Tower Blocks",
+  "description": "原創 3D 疊塔遊戲：等角投影、動態色彩漸變、完美對齊連擊音效與物理碎塊。",
+  "requestFramePermissions": []
 }

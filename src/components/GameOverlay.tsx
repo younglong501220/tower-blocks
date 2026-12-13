@@ -189,7 +189,7 @@ export const GameOverlay: React.FC<GameOverlayProps> = ({
               </div>
             ) : (
               <div className="text-xs font-bold tracking-widest text-slate-400 uppercase mb-2">
-                STACK OVER
+                TOWER OVER
               </div>
             )}
 
